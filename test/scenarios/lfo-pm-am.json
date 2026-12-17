@@ -1,0 +1,26 @@
+{
+ "fs": 48000,
+ "seconds": 2.5,
+ "settings": {
+  "lf_wav": 0,
+  "lf_spd": 55,
+  "lf_dly": 40,
+  "lf_pmd": 60,
+  "lf_pms": 5,
+  "lf_amd": 80,
+  "lf_ams": 2,
+  "o1_am": 1,
+  "lf_syn": 1
+ },
+ "events": [
+  {
+   "t": 0.05,
+   "on": 69,
+   "vel": 100
+  },
+  {
+   "t": 2.25,
+   "off": 69
+  }
+ ]
+}

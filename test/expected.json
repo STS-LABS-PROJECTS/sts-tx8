@@ -1,0 +1,72 @@
+{
+ "bend-wheel.json": {
+  "samples": 153600,
+  "rms": 0.0798634688,
+  "peak": 0.1337542824
+ },
+ "ep-chord.json": {
+  "samples": 211200,
+  "rms": 0.04960366644,
+  "peak": 0.443444686
+ },
+ "feedback-clean-2x.json": {
+  "samples": 115200,
+  "rms": 0.02886137173,
+  "peak": 0.07396064401
+ },
+ "feedback-dirty.json": {
+  "samples": 115200,
+  "rms": 0.03308009903,
+  "peak": 0.0692983794
+ },
+ "filter-lp24.json": {
+  "samples": 192000,
+  "rms": 0.04158866134,
+  "peak": 0.1092944529
+ },
+ "fixed-wave-shift.json": {
+  "samples": 192000,
+  "rms": 0.02651823157,
+  "peak": 0.09150746207
+ },
+ "fm-bass-mono.json": {
+  "samples": 192000,
+  "rms": 0.04062078544,
+  "peak": 0.1503906226
+ },
+ "fx.json": {
+  "samples": 192000,
+  "rms": 0.1641445577,
+  "peak": 0.6839859756
+ },
+ "init-sine.json": {
+  "samples": 115200,
+  "rms": 0.07389512117,
+  "peak": 0.1277701557
+ },
+ "lfo-pm-am.json": {
+  "samples": 240000,
+  "rms": 0.05527633838,
+  "peak": 0.1287830292
+ },
+ "poly-steal.json": {
+  "samples": 240000,
+  "rms": 0.2188898354,
+  "peak": 0.8458938322
+ },
+ "reverb-tail.json": {
+  "samples": 288000,
+  "rms": 0.03063187093,
+  "peak": 0.1387018812
+ },
+ "sh-lfo.json": {
+  "samples": 192000,
+  "rms": 0.08541061913,
+  "peak": 0.1279817506
+ },
+ "unison.json": {
+  "samples": 153600,
+  "rms": 0.06754406756,
+  "peak": 0.3922812248
+ }
+}
